@@ -11,7 +11,7 @@ function App() {
           <a href="#pedido">Tu pedido</a>
           <a href="#contacto">Contacto</a>
         </nav>
-        <h1>Bodega Nodi</h1>
+        <h1>Bodega Nodi 2026</h1>
         <p className="horario">Abierto todos los días, de 7 a. m. a 10 p. m.</p>
       </header>
 
